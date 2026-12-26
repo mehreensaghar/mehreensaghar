@@ -1,6 +1,6 @@
 <img src="assets/banner.png" alt="Mehreen Saghar, AI engineer in Karachi. Agentic AI, computer vision and machine learning." width="100%">
 
-I'm an AI engineer at Wavetec, where I lead a project team building agent-based reporting, forecasting and automation. My public work is grouped by field below.
+I'm an AI engineer at Wavetec, building agent-based reporting, forecasting and automation. My public work is grouped by field below.
 
 [Agentic AI and Claude skills](#agentic-ai-and-claude-skills) · [Computer vision](#computer-vision) · [Machine learning and NLP](#machine-learning-and-nlp) · [Software and backend](#software-and-backend)
 
