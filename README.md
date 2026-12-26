@@ -1,8 +1,10 @@
-<img src="assets/banner.png" alt="Mehreen Saghar, AI engineer in Karachi. I build Claude skills, AI agents and computer vision systems." width="100%">
+<img src="assets/banner.png" alt="Mehreen Saghar, AI engineer in Karachi. Agentic AI, computer vision and machine learning." width="100%">
 
-I'm an AI engineer at Wavetec. At work I lead a project team building agent-based reporting, forecasting and automation. In the open, I publish free Claude skills that anyone can install.
+I'm an AI engineer at Wavetec, where I lead a project team building agent-based reporting, forecasting and automation. My public work is grouped by field below.
 
-## Claude skills
+[Agentic AI and Claude skills](#agentic-ai-and-claude-skills) · [Computer vision](#computer-vision) · [Machine learning and NLP](#machine-learning-and-nlp) · [Software and backend](#software-and-backend)
+
+## Agentic AI and Claude skills
 
 <table>
 <tr>
@@ -41,14 +43,34 @@ npx skills add mehreensaghar/kinetik
 
 If one of them saves you time, a star helps other people find it. If something breaks, [open an issue](https://github.com/mehreensaghar/humancv/issues).
 
-## Other projects
+## Computer vision
 
 | Project | What it does | Built with |
 |---|---|---|
 | [video-synopsis](https://github.com/mehreensaghar/video-synopsis) | Condenses CCTV footage to the moments with people in them: 52 minutes down to 7 | YOLOv8, OpenCV |
-| [VibeShift](https://github.com/mehreensaghar/VibeShift) | Moves music from one genre to another (final year project) | PyTorch, CycleGAN, HiFi-GAN |
 | [dent_removal](https://github.com/mehreensaghar/dent_removal) | Finds dents in car photos and paints them out | YOLOv8-seg, LaMa |
 | [Facemodel_increaseFPS](https://github.com/mehreensaghar/Facemodel_increaseFPS) | Benchmarks six ways to speed up face detection | Python, OpenCV |
+| [FastGrading](https://github.com/mehreensaghar/FastGrading) | Grades multiple-choice answer sheets from a photo or webcam | Python, OpenCV |
+| [YOLO-sign-language-detection](https://github.com/mehreensaghar/YOLO-sign-language-detection) | Recognises sign-language hand gestures in images | YOLO, PyTorch |
+
+## Machine learning and NLP
+
+| Project | What it does | Built with |
+|---|---|---|
+| [VibeShift](https://github.com/mehreensaghar/VibeShift) | Moves music from one genre to another (final year project) | PyTorch, CycleGAN, HiFi-GAN |
+| [RUSAD-sentiment-analysis-NLP-Proj-](https://github.com/mehreensaghar/RUSAD-sentiment-analysis-NLP-Proj-) | Compares four sentiment models on Roman Urdu reviews, from word lists to a transformer | XLM-RoBERTa, scikit-learn |
+| [AI-Resume-Analyzer](https://github.com/mehreensaghar/AI-Resume-Analyzer) | Scores a CV against a job description and suggests fixes | OpenAI, Streamlit |
+| [Fake-job-prediction](https://github.com/mehreensaghar/Fake-job-prediction) | Compares six models at spotting fake job posts | scikit-learn, Keras |
+| [movie-recommendation-system](https://github.com/mehreensaghar/movie-recommendation-system) | Suggests five films similar to one you pick | Collaborative filtering, Streamlit |
+| [Vector-space-model](https://github.com/mehreensaghar/Vector-space-model) | Ranks documents by how well they match a query | TF-IDF, Python |
+
+## Software and backend
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Instagram-FastAPI](https://github.com/mehreensaghar/Instagram-FastAPI) | Backend for an Instagram-style app | FastAPI, Celery, Docker |
+| [inventory_tracking_system](https://github.com/mehreensaghar/inventory_tracking_system) | Inventory tracking API, built in three stages (case study) | Python |
+| [NEXUS-Banking-app-](https://github.com/mehreensaghar/NEXUS-Banking-app-) | Desktop banking app with transfers, bills and OTP login | Java Swing, MySQL |
 
 ## Contact
 
